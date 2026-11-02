@@ -1,14 +1,8 @@
 {
-  "fetchedAt": "2026-09-07T19:53:30.957Z",
+  "fetchedAt": "2026-11-02T23:27:01.432Z",
   "source": "openholidaysapi.org",
   "subdivision": "DE-TH",
   "holidays": [
-    {
-      "id": "dd933683-1b2b-49e6-9933-4b565cef0d37",
-      "name": "Herbstferien",
-      "startDate": "2026-10-12",
-      "endDate": "2026-10-24"
-    },
     {
       "id": "d143fd7f-0086-4866-b22e-870e069cf39a",
       "name": "Weihnachtsferien",
@@ -56,6 +50,12 @@
       "name": "Winterferien",
       "startDate": "2028-02-07",
       "endDate": "2028-02-12"
+    },
+    {
+      "id": "062833d9-b258-4eda-90ff-005ea1ee832a",
+      "name": "Osterferien",
+      "startDate": "2028-04-03",
+      "endDate": "2028-04-15"
     }
   ]
 }
