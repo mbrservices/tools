@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-02T23:27:01.432Z",
+  "fetchedAt": "2026-12-01T06:44:01.499Z",
   "source": "openholidaysapi.org",
   "subdivision": "DE-TH",
   "holidays": [
@@ -56,6 +56,12 @@
       "name": "Osterferien",
       "startDate": "2028-04-03",
       "endDate": "2028-04-15"
+    },
+    {
+      "id": "0a592f56-9e46-4b30-8391-70c224408d14",
+      "name": "Schulfreier Tag",
+      "startDate": "2028-05-26",
+      "endDate": "2028-05-26"
     }
   ]
 }
